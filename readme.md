@@ -28,3 +28,7 @@ I recommend using a Virtual Environment (venv) when running this project locally
 ```
 > python duplicate_directory.py C:\path\to\directory\to\crawl
 ```
+
+## GUI Roadmap
+
+Initial branch created to implement a graphical interface version.
